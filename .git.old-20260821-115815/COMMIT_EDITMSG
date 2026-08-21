@@ -1,0 +1,5 @@
+fix: open content search as a palette, not a sidebar tab
+
+Mod+Shift+F now uses the same centered overlay as Quick Open. The
+search tab stays hidden for settings. Requests send session cwd and
+the host falls back to process.cwd() so empty results are less likely.

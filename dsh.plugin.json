@@ -1,0 +1,12 @@
+{
+  "name": "dsh-file-search",
+  "description": "Quick Open and ripgrep search for the DeepSeek Harness web GUI",
+  "version": "0.1.0",
+  "entry": {
+    "name": "dsh-file-search",
+    "inject": ["webServer", "sessions"]
+  },
+  "client": {
+    "platform": "web"
+  }
+}

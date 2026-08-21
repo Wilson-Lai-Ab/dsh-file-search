@@ -1,0 +1,8 @@
+0000000000000000000000000000000000000000 bb7457c103da50712ab771276bd2207aae39df08 Wilson.Lai <Wilson.Lai@kuka.com> 1787148193 +0800	commit (initial): docs: add file-search plugin design spec
+bb7457c103da50712ab771276bd2207aae39df08 2f129f84e3f508c46b4b431964497596b7e42bb3 Wilson.Lai <Wilson.Lai@kuka.com> 1787148464 +0800	commit: docs: add file-search implementation plan
+2f129f84e3f508c46b4b431964497596b7e42bb3 2f129f84e3f508c46b4b431964497596b7e42bb3 Wilson.Lai <Wilson.Lai@kuka.com> 1787148560 +0800	checkout: moving from main to feat/file-search
+2f129f84e3f508c46b4b431964497596b7e42bb3 90f9e550627111a0e036a57903838ed880d52d4e Wilson.Lai <Wilson.Lai@kuka.com> 1787149284 +0800	commit: feat: fuzzy scoring, ignore rules, and cwd path index
+90f9e550627111a0e036a57903838ed880d52d4e dae90d925265efd8025732b83ede9956e44da112 Wilson.Lai <Wilson.Lai@kuka.com> 1787149650 +0800	commit: feat: host file and content search remotes
+dae90d925265efd8025732b83ede9956e44da112 21969a366ce0b3f9ce503b7fe976daae03300951 Wilson.Lai <Wilson.Lai@kuka.com> 1787150370 +0800	commit: feat: Quick Open palette and ripgrep search tab
+21969a366ce0b3f9ce503b7fe976daae03300951 238475ac4ebe2f9934ba8bd186f9d85189ce918b Wilson.Lai <Wilson.Lai@kuka.com> 1787151147 +0800	commit: fix: attach to betterSidebar when it arrives later
+238475ac4ebe2f9934ba8bd186f9d85189ce918b a2d5e1ad7e033a64631e856d8f63261784c618f2 Wilson.Lai <Wilson.Lai@kuka.com> 1787191825 +0800	commit: fix: open content search as a palette, not a sidebar tab
